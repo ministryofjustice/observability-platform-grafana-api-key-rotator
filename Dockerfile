@@ -1,7 +1,7 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - AWS Lambda does not support HEALTHCHECK
 #checkov:skip=CKV_DOCKER_3: USER not required - A non-root user is used by AWS Lambda
 
-FROM public.ecr.aws/lambda/python:3.15.2026.12.07.21@sha256:015fe412a068eefa858c1dd84ccc5f7f380ec159cb171f9c8611314a5aa1a07a
+FROM public.ecr.aws/lambda/python:3.15.2026.12.09.05@sha256:59c2e60a15f73388ee0c659db087859a555671f421be9d4b3f296998a049274d
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Observability Platform (observability-platform@digital.justice.gov.uk)" \
