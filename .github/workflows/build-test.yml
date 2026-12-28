@@ -23,7 +23,7 @@ jobs:
 
       - name: Set Up Container Structure Test
         id: setup_container_structure_test
-        uses: ministryofjustice/modernisation-platform-github-actions/setup-container-structure-test@95a3313033d7a4e8c8c651140b8eec3c93dfeb21 # v6.5.2
+        uses: ministryofjustice/modernisation-platform-github-actions/setup-container-structure-test@528b093c979c965e1004e0a21a442345ae1cc211 # v6.6.0
 
       - name: Build and Test
         id: build_and_test
